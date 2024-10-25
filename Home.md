@@ -8,6 +8,10 @@ Welcome to the Cenote-Taker3 wiki!
 
 `cenotetaker3 -c /home/zhaohailong/Cenote-Taker3/covid-seq/all.fa -r my_meta_ct3 -p T`
 
+#别人用我的环境
+`conda activate /home/zhaohailong/miniconda3/envs/ct3_env`
+
+
 this script dir: /home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote
 000000000000000000000000000000
 000000000000000000000000000000
