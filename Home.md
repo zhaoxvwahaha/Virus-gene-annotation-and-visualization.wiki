@@ -97,7 +97,7 @@ This Cenote-Taker run finished in 0:03:10.120000
 ### output of Cenote-Taker 3
 <img width="734" alt="image" src="https://github.com/user-attachments/assets/ed486502-bd2c-4b14-aa08-964664f204df">
 
-`{run_title}/
+```{run_title}/
 |   {run_title}_virus_summary.tsv                 <- main summary file for each virus
 |   {run_title}_virus_sequences.fna               <- all virus genome seqs
 |   {run_title}_virus_AA.faa                      <- all virus AA seqs
