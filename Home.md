@@ -19,11 +19,11 @@
 
 1. Use mamba to install the bioconda package 
 
-`conda create -n ct3_env -c conda-forge -c bioconda cenote-taker3=3.3.2`
+```conda create -n ct3_env -c conda-forge -c bioconda cenote-taker3=3.3.2```
 
 2. Activate the conda enviroment
 
-`conda activate ct3_env`
+```conda activate ct3_env```
 
 3. Change to a directory where you'd like to install databases and run database script, specify DB directory with -o.
 
