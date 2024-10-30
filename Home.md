@@ -51,21 +51,9 @@ Use your own data or the demo data of covid genomes
 If the software executes successfully, you’ll see the information displayed in your terminal：
 
 this script dir: /home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote
-000000000000000000000000000000
-000000000000000000000000000000
-0000000000 ^^^^^^^^ 0000000000
-0000000 ^^^^^^^^^^^^^^ 0000000
-00000 ^^^^^ CENOTE ^^^^^ 00000
-00000 ^^^^^ TAKER! ^^^^^ 00000
-000000 ^^^^^^^^^^^^^^^^ 000000
-0000000 ^^^^^^^^^^^^^^ 0000000
-0000000000 ^^^^^^^^ 0000000000
-000000000000000000000000000000
-000000000000000000000000000000
 FASTA checked.
 my_meta_ct3
 time update: configuring run directory  10-25-24---19:24:49
-@@@@@@@@@@@@@@@@@@@@@@@@@
 Your specified arguments:
 Cenote-Taker version:              3.3.2
 original contigs:                  Cenote-Taker3/covid-seq/all.fa
@@ -98,10 +86,9 @@ time update: running pyhmmer on all ORFs  10-25-24---19:24:52
 ...
 ...
 time update: Making virus summary table 10-25-24---19:27:53
-
->>> 5 contigs over 1000 nt were searched and 5 viruses were detected and annotated.
->>> In all, 90% of virus genes were annotated with functional information.
->>> 5 contig(s) over 10kb went through pruning module and 5 were shortened by pruning.
+5 contigs over 1000 nt were searched and 5 viruses were detected and annotated.
+In all, 90% of virus genes were annotated with functional information.
+5 contig(s) over 10kb went through pruning module and 5 were shortened by pruning.
 
 Cenote-Taker finishing now 10-25-24---19:27:55
 output: my_meta_ct3
