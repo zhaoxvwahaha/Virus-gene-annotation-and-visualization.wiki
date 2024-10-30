@@ -1,16 +1,54 @@
-Welcome to the Cenote-Taker3 wiki!
+# Workshop：virus genes annotation
 
-`mamba create -n ct3_env -c conda-forge -c bioconda cenote-taker3=3.3.2`
+## Overview
+
+
+## Objectives
+
+- Learn how to xx using **[Cenote-Taker3](https://github.com/mtisza1/Cenote-Taker3)** to 
+
+## Softwares and Databases
+
+## Steps
+ 
+### Install Cenote-Taker3
+
+- Using conda or mamba (**recommended**): 
+
+  Cenote-Taker3 has some scrict prerequisites of dependent softwares or tools, so we create a new environment for it
+
+1. Use mamba to install the bioconda package 
+
+`conda create -n ct3_env -c conda-forge -c bioconda cenote-taker3=3.3.2`
+
+2. Activate the conda enviroment
 
 `conda activate ct3_env`
 
-`get_ct3_dbs -o ct3_DBs --hmm T --hallmark_tax T --refseq_tax  T --mmseqs_cdd T --domain_list T` #下载库文件，较大，容易中断
+3. Change to a directory where you'd like to install databases and run database script, specify DB directory with -o.
 
-`cenotetaker3 -c /home/zhaohailong/Cenote-Taker3/covid-seq/all.fa -r my_meta_ct3 -p T`
+`get_ct3_dbs -o ct3_DBs --hmm T --hallmark_tax T --refseq_tax  T --mmseqs_cdd T --domain_list T` 
 
-#别人用我的环境
+Set the database directory as a conda environmental variable.
+`conda env config vars set CENOTE_DBS=/home/zhaohailong/ct3_DBs`
+
+note: The total database file size is 3.0 GB after decompression, making it prone to interruptions during download and requiring several hours to complete. To save time, just use the my enviroment which I’ve already downloaded database.
+
 `conda activate /home/zhaohailong/miniconda3/envs/ct3_env`
+`conda env config vars set CENOTE_DBS=/path/to/ct3_DBs`
 
+### Running Cenote-Taker 3
+Make sure conda environment is activated
+**Help Menu**
+You can see all the parameters and their explainations with -h
+`cenotetaker3 -h`
+**Run with your contigs data**
+Use your own data or the demo data of covid genomes
+`cenotetaker3 -c **/home/zhaohailong/Cenote-Taker3/covid-seq/all.fa** -r my_meta_ct3`
+ -c your Contig file in fasta format
+ -r Name of this run. A directory of this name will be created 
+
+If the software executes successfully, you’ll see the information displayed in your terminal：
 
 this script dir: /home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote
 000000000000000000000000000000
@@ -56,116 +94,9 @@ Max seq length to assess DTRs:     1000000
 time update: running pyrodigal on all contigs  10-25-24---19:24:49
 pyrodigal part finished in 0.31 seconds
 time update: running pyhmmer on all ORFs  10-25-24---19:24:52
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote/python_modules/pyhmmer_runner.py:65: DeprecationWarning: TopHits.query_name has been deprecated in v0.10.10 and will be removed in v0.11.0, use TopHits.query to access the properties of the original query object directly
-  quer1 = model.query_name.decode()
-pyhmmscan of Virion_HMMs.h3m finished in 32.11 seconds
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote/python_modules/pyhmmer_runner.py:65: DeprecationWarning: TopHits.query_name has been deprecated in v0.10.10 and will be removed in v0.11.0, use TopHits.query to access the properties of the original query object directly
-  quer1 = model.query_name.decode()
-pyhmmscan of DNA_rep_HMMs.h3m finished in 2.37 seconds
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote/python_modules/pyhmmer_runner.py:65: DeprecationWarning: TopHits.query_name has been deprecated in v0.10.10 and will be removed in v0.11.0, use TopHits.query to access the properties of the original query object directly
-  quer1 = model.query_name.decode()
-pyhmmscan of RDRP_HMMs.h3m finished in 4.01 seconds
-5 contigs with at least 1 virion rdrp hallmark genes found
-grabbing contigs with minimum marker gene number 10-25-24---19:25:44
-detecting DTRs and ITRs 10-25-24---19:25:44
-rotating DTR contigs 10-25-24---19:25:45
-forcing final ORF calls to be prodigal-gv
-redoing ORF calls for each sequence 10-25-24---19:25:45
-pyrodigal part finished in 0.21 seconds
-time update: running pyhmmer hallmark dbs on final ORFs 10-25-24---19:25:46
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote/python_modules/pyhmmer_runner.py:65: DeprecationWarning: TopHits.query_name has been deprecated in v0.10.10 and will be removed in v0.11.0, use TopHits.query to access the properties of the original query object directly
-  quer1 = model.query_name.decode()
-pyhmmscan of Virion_HMMs.h3m finished in 29.82 seconds
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote/python_modules/pyhmmer_runner.py:65: DeprecationWarning: TopHits.query_name has been deprecated in v0.10.10 and will be removed in v0.11.0, use TopHits.query to access the properties of the original query object directly
-  quer1 = model.query_name.decode()
-pyhmmscan of DNA_rep_HMMs.h3m finished in 2.45 seconds
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote/python_modules/pyhmmer_runner.py:65: DeprecationWarning: TopHits.query_name has been deprecated in v0.10.10 and will be removed in v0.11.0, use TopHits.query to access the properties of the original query object directly
-  quer1 = model.query_name.decode()
-pyhmmscan of RDRP_HMMs.h3m finished in 3.86 seconds
-time update: running pyhmmer additional annotation HMMs on final ORFs 10-25-24---19:26:29
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote/python_modules/pyhmmer_runner.py:65: DeprecationWarning: TopHits.query_name has been deprecated in v0.10.10 and will be removed in v0.11.0, use TopHits.query to access the properties of the original query object directly
-  quer1 = model.query_name.decode()
-pyhmmscan of Useful_Annotation_HMMs.h3m finished in 29.76 seconds
-time update: running mmseqs2 against CDD with ORFs not annotated with HMMs 10-25-24---19:27:03
-time update: assessing each gene on all contigs and scoring contigs for virusness  10-25-24---19:27:15
-time update: pulling out virus parts of contigs >= 10 kb 10-25-24---19:27:23
-
-time update: reconfiguring gene/contig coordinates after prune 10-25-24---19:27:24
-time update: running pyhmmer on PHROGs HMMs on final ORFs 10-25-24---19:27:24
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float32'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:555: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  setattr(self, word, getattr(machar, word).flat[0])
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/numpy/_core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
-  return self._float_to_str(self.smallest_subnormal)
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote/python_modules/pyhmmer_runner.py:65: DeprecationWarning: TopHits.query_name has been deprecated in v0.10.10 and will be removed in v0.11.0, use TopHits.query to access the properties of the original query object directly
-  quer1 = model.query_name.decode()
-pyhmmscan of phrogs_for_ct.h3m finished in 5.42 seconds
-not running hhsearch/hhblits
-time update: tRNAscan-SE on virus contigs 10-25-24---19:27:31
-not mapping reads
-time update: reassessing taxonomy on final virus seqs with mmseqs2 10-25-24---19:27:32
-time update: Making genome map and sequin files 10-25-24---19:27:51
-/home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote/python_modules/make_sequin_tbls.py:233: SyntaxWarning: invalid escape sequence '\.'
-  productstr = re.sub("\..*", "", row['evidence_description'])
+...
+...
+...
 time update: Making virus summary table 10-25-24---19:27:53
 
 >>> 5 contigs over 1000 nt were searched and 5 viruses were detected and annotated.
@@ -175,3 +106,27 @@ time update: Making virus summary table 10-25-24---19:27:53
 Cenote-Taker finishing now 10-25-24---19:27:55
 output: my_meta_ct3
 This Cenote-Taker run finished in 0:03:10.120000
+
+### output of Cenote-Taker 3
+<img width="734" alt="image" src="https://github.com/user-attachments/assets/ed486502-bd2c-4b14-aa08-964664f204df">
+
+`{run_title}/
+|   {run_title}_virus_summary.tsv                 <- main summary file for each virus
+|   {run_title}_virus_sequences.fna               <- all virus genome seqs
+|   {run_title}_virus_AA.faa                      <- all virus AA seqs
+|   {run_title}_prune_summary.tsv                 <- summary of pruning of each sequence
+|   final_genes_to_contigs_annotation_summary.tsv <- annotation info, all genes
+|   run_arguments.txt                             <- arguments used in this run
+│   {run_title}_cenotetaker.log                   <- main log file
+│
+└───sequin_and_genome_maps/
+│   │   {run_title}*gbf                           <- genome maps
+│   │   {run_title}*fsa                           <- genome sequence
+│   │   {run_title}*gtf                           <- feature table gtf format
+│   │   {run_title}*tbl                           <- feature table sequin format
+│   │   {run_title}*sqn                           <- non-human-readable sequin file for GenBank sub
+│   │   {run_title}*cmt                           <- sequin comment file
+│
+└───ct_processing/
+    │   --- many intermediate files ---`
+
