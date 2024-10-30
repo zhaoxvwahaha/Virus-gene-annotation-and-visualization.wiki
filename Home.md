@@ -31,29 +31,39 @@ conda activate ct3_env
 
 3. Change to a directory where you'd like to install databases and run database script, specify DB directory with -o.
 
-`get_ct3_dbs -o ct3_DBs --hmm T --hallmark_tax T --refseq_tax  T --mmseqs_cdd T --domain_list T` 
+```bash
+get_ct3_dbs -o ct3_DBs --hmm T --hallmark_tax T --refseq_tax  T --mmseqs_cdd T --domain_list T
+```
 
 Set the database directory as a conda environmental variable.
-`conda env config vars set CENOTE_DBS=/home/zhaohailong/ct3_DBs`
+```bash
+conda env config vars set CENOTE_DBS=/home/zhaohailong/ct3_DBs
+```
 
 note: The total database file size is 3.0 GB after decompression, making it prone to interruptions during download and requiring several hours to complete. To save time, just use the my enviroment which I’ve already downloaded database.
 
-`conda activate /home/zhaohailong/miniconda3/envs/ct3_env`
-`conda env config vars set CENOTE_DBS=/path/to/ct3_DBs`
+```bash
+conda activate /home/zhaohailong/miniconda3/envs/ct3_env
+conda env config vars set CENOTE_DBS=/path/to/ct3_DBs
+```
 
 ### Running Cenote-Taker 3
 Make sure conda environment is activated
 **Help Menu**
 You can see all the parameters and their explainations with -h
-`cenotetaker3 -h`
+```bash
+cenotetaker3 -h
+```
 **Run with your contigs data**
 Use your own data or the demo data of covid genomes
-`cenotetaker3 -c **/home/zhaohailong/Cenote-Taker3/covid-seq/all.fa** -r my_meta_ct3`
+```bash
+cenotetaker3 -c **/home/zhaohailong/Cenote-Taker3/covid-seq/all.fa** -r my_meta_ct3
+```
  -c your Contig file in fasta format
  -r Name of this run. A directory of this name will be created 
 
 If the software executes successfully, you’ll see the information displayed in your terminal：
-
+```bash
 this script dir: /home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote
 FASTA checked.
 my_meta_ct3
@@ -97,11 +107,12 @@ In all, 90% of virus genes were annotated with functional information.
 Cenote-Taker finishing now 10-25-24---19:27:55
 output: my_meta_ct3
 This Cenote-Taker run finished in 0:03:10.120000
-
+```
 ### output of Cenote-Taker 3
 <img width="734" alt="image" src="https://github.com/user-attachments/assets/ed486502-bd2c-4b14-aa08-964664f204df">
 
-```{run_title}/
+```bash
+{run_title}/
 |   {run_title}_virus_summary.tsv                 <- main summary file for each virus
 |   {run_title}_virus_sequences.fna               <- all virus genome seqs
 |   {run_title}_virus_AA.faa                      <- all virus AA seqs
@@ -120,4 +131,4 @@ This Cenote-Taker run finished in 0:03:10.120000
 │
 └───ct_processing/
     │   --- many intermediate files ---`
-
+```
