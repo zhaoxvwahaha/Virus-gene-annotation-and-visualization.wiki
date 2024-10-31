@@ -1,4 +1,4 @@
-# Workshop：virus genes annotation
+# Workshop：Virus genes annotation
 
 ## Overview
 
@@ -6,16 +6,20 @@ Viruses, despite their great abundance and significance in biological systems, r
 Cenote-Taker 3 which publised at 2013, uses a flexible set of modules to automatically annotate the sequence features of contigs, providing more gene information than comparable tools. The outputs include readable and interactive genome maps, virome summary tables, and files that can be directly submitted to GenBank, which facilitate virus discovery, annotation, and expansion of the known virome.
 Visit [Cenote-Taker3](https://github.com/mtisza1/Cenote-Taker3)to get more information about it. 
 
-
-
 ## Objectives
 
-- Learn how to xx using **[Cenote-Taker3](https://github.com/mtisza1/Cenote-Taker3)** to 
+- Learn how to download and use **[Cenote-Taker3](https://github.com/mtisza1/Cenote-Taker3)** to annotate genome.
+
+- Learn how to transfer file between local and server.
+
+- Learn how to visulize the gene annotation results.
 
 ## Softwares and Databases
 
+Cenote-Taker3 and its build-in databases
+
 ## Steps
- 
+
 ### Install Cenote-Taker3
 
 - Using conda or mamba (**recommended**): 
@@ -40,35 +44,42 @@ conda activate ct3_env
 get_ct3_dbs -o ct3_DBs --hmm T --hallmark_tax T --refseq_tax  T --mmseqs_cdd T --domain_list T
 ```
 
-Set the database directory as a conda environmental variable.
+4. Set the database directory as a conda environmental variable.
 ```bash
 conda env config vars set CENOTE_DBS=/home/zhaohailong/ct3_DBs
 ```
 
-note: The total database file size is 3.0 GB after decompression, making it prone to interruptions during download and requiring several hours to complete. To save time, just use the my enviroment which I’ve already downloaded database.
+Note: The total database file size is 3.0 GB after decompression, making it prone to interruptions during download and requiring several hours to complete. To save time, you can directly use my environment, which is already fully configured.
 
 ```bash
 conda activate /home/zhaohailong/miniconda3/envs/ct3_env
+
 conda env config vars set CENOTE_DBS=/path/to/ct3_DBs
 ```
 
 ### Running Cenote-Taker 3
 Make sure conda environment is activated
+
 **Help Menu**
+
 You can see all the parameters and their explainations with -h
+
 ```bash
 cenotetaker3 -h
 ```
 **Run with your contigs data**
+
 Use your own data or the demo data of covid genomes
+
 ```bash
 cenotetaker3 -c **/home/zhaohailong/Cenote-Taker3/covid-seq/all.fa** -r my_meta_ct3
 ```
- -c your Contig file in fasta format
+ -c your input file in fasta format
 
  -r Name of this run. A directory of this name will be created 
 
 If the software executes successfully, you’ll see the information displayed in your terminal：
+
 ```bash
 this script dir: /home/zhaohailong/miniconda3/envs/ct3_env/lib/python3.12/site-packages/cenote
 FASTA checked.
@@ -114,7 +125,7 @@ Cenote-Taker finishing now 10-25-24---19:27:55
 output: my_meta_ct3
 This Cenote-Taker run finished in 0:03:10.120000
 ```
-### output of Cenote-Taker 3
+### Output of Cenote-Taker 3
 <img width="734" alt="image" src="https://github.com/user-attachments/assets/ed486502-bd2c-4b14-aa08-964664f204df">
 
 ```bash
@@ -138,14 +149,14 @@ This Cenote-Taker run finished in 0:03:10.120000
 └───ct_processing/
     │   --- many intermediate files ---`
 ```
-## Review the file content and understand its meaning.
+Review the file content and understand its meaning.
 
 ```bash
 less -S yourfile
 ```
-## Visulize genome map output file *.gbf
+### Visulize genome map output file *.gbf
 
-### Transfer your *.gbf file on BGI server to your local laptop
+1. Transfer your *.gbf file on BGI server to your local laptop
 
 （1）Login into [bastion ](https://uomc.genomics.cn/shterm/login?logout) on your web browser
 
@@ -155,12 +166,13 @@ less -S yourfile
 
 <img width="449" alt="image" src="https://github.com/user-attachments/assets/cdf89ae8-d84c-4ab2-ba21-65e81657b716">
 
-(2)Use file transfer tools (FileZilla on Mac, Winscp on Windows) to transfer files between your local computer and Server.
+(2) Use file transfer tools (FileZilla on Mac, Winscp on Windows) to transfer files between your local computer and Server.
 
 <img width="1194" alt="image" src="https://github.com/user-attachments/assets/80267dcc-2487-4771-855d-129f7b1eb3f7">
 
 
-### visulize the *.gbf in **Geneious** (also there are some other tools can do this, but some of them require converting the file format first.)
+2. Visulize the *.gbf in **Geneious** 
+Also there are some other tools such as UCSC Genome Browser, IGV, SnapGene Viewer can do this, but some of them require converting the file format first.)
 
 <img width="698" alt="image" src="https://github.com/user-attachments/assets/e026d6bb-fc6c-4ef2-88be-6cb09123bf70">
 
@@ -170,4 +182,5 @@ less -S yourfile
 
 
 **Reference**
+
 [1] Michael J Tisza, Anna K Belford, Guillermo Domínguez-Huerta, Benjamin Bolduc, Christopher B Buck, Cenote-Taker 2 democratizes virus discovery and sequence annotation, Virus Evolution, Volume 7, Issue 1, January 2021, veaa100, https://doi.org/10.1093/ve/veaa100
