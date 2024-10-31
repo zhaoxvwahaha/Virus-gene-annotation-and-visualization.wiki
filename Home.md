@@ -147,9 +147,7 @@ less -S yourfile
 
 ### Transfer your *.gbf file on BGI server to your local laptop
 
-（1）Login into you bastion on your web browser
-
-[bastion ](https://uomc.genomics.cn/shterm/login?logout)
+（1）Login into [bastion ](https://uomc.genomics.cn/shterm/login?logout) on your web browser
 
 <img width="389" alt="image" src="https://github.com/user-attachments/assets/117e2939-f895-45cf-93b5-80a138817408">
 
@@ -157,9 +155,10 @@ less -S yourfile
 
 <img width="449" alt="image" src="https://github.com/user-attachments/assets/cdf89ae8-d84c-4ab2-ba21-65e81657b716">
 
+(2)Use file transfer tools (FileZilla on Mac, Winscp on Windows) to transfer files between your local computer and Server.
+
 <img width="1194" alt="image" src="https://github.com/user-attachments/assets/80267dcc-2487-4771-855d-129f7b1eb3f7">
 
-Use FileZilla on Mac, Winscp on Windows to transfer files between your local computer and Server.
 
 ### visulize the *.gbf in **Geneious** (also there are some other tools can do this, but some of them require converting the file format first.)
 
