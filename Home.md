@@ -6,6 +6,26 @@ Viruses, despite their great abundance and significance in biological systems, r
 Cenote-Taker 3 which publised at 2013, uses a flexible set of modules to automatically annotate the sequence features of contigs, providing more gene information than comparable tools. The outputs include readable and interactive genome maps, virome summary tables, and files that can be directly submitted to GenBank, which facilitate virus discovery, annotation, and expansion of the known virome.
 Visit [Cenote-Taker3](https://github.com/mtisza1/Cenote-Taker3)to get more information about it. 
 
+![image](https://github.com/user-attachments/assets/42465112-a857-4432-a93c-861125805923)
+
+Cenote-Taker 3 is a virus bioinformatics tool that scales from individual genomes sequences to massive metagenome assemblies to:
+
+Identify sequences containing genes specific to viruses (virus hallmark genes)
+
+Annotate virus sequences including:
+
+---a) adaptive ORF calling
+
+---b) a large catalog of HMMs from virus gene families for functional annotation
+
+---c) Hierarchical taxonomy assignment based on hallmark genes
+
+---d) mmseqs2-based CDD database search
+
+---e) tabular (.tsv) and interactive genome map (.gbf) outputs
+
+
+
 ## Objectives
 
 - Learn how to download and use **[Cenote-Taker3](https://github.com/mtisza1/Cenote-Taker3)** to annotate genome.
