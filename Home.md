@@ -60,6 +60,7 @@ Use your own data or the demo data of covid genomes
 cenotetaker3 -c **/home/zhaohailong/Cenote-Taker3/covid-seq/all.fa** -r my_meta_ct3
 ```
  -c your Contig file in fasta format
+
  -r Name of this run. A directory of this name will be created 
 
 If the software executes successfully, you’ll see the information displayed in your terminal：
