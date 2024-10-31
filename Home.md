@@ -2,6 +2,11 @@
 
 ## Overview
 
+Viruses, despite their great abundance and significance in biological systems, remain largely mysterious. Indeed, the vast majority of the perhaps hundreds of millions of viral species on the planet remain undiscovered. Additionally, many viruses deposited in central databases like GenBank and RefSeq are littered with genes annotated as ‘hypothetical protein’ or the equivalent[1], a efficient virus discovery and annotation tool is needed to discover familiar or divergent viral sequences from user-input contigs.
+Cenote-Taker 3 which publised at 2013, uses a flexible set of modules to automatically annotate the sequence features of contigs, providing more gene information than comparable tools. The outputs include readable and interactive genome maps, virome summary tables, and files that can be directly submitted to GenBank, which facilitate virus discovery, annotation, and expansion of the known virome.
+Visit [Cenote-Taker3](https://github.com/mtisza1/Cenote-Taker3)to get more information about it. 
+
+
 
 ## Objectives
 
@@ -133,3 +138,23 @@ This Cenote-Taker run finished in 0:03:10.120000
 └───ct_processing/
     │   --- many intermediate files ---`
 ```
+## Review the file content and understand its meaning.
+
+```bash
+less -S yourfile
+```
+## Visulize genome map output file *.gbf
+### Transfer your *.gbf file on BGI server to your local laptop
+（1）Login into you bastion on your web browser
+[bastion ](https://uomc.genomics.cn/shterm/login?logout)
+<img width="389" alt="image" src="https://github.com/user-attachments/assets/117e2939-f895-45cf-93b5-80a138817408">
+（2）
+<img width="996" alt="image" src="https://github.com/user-attachments/assets/b93a17ae-4e59-47e8-8fa2-5a09df5e831d">
+<img width="449" alt="image" src="https://github.com/user-attachments/assets/cdf89ae8-d84c-4ab2-ba21-65e81657b716">
+<img width="1194" alt="image" src="https://github.com/user-attachments/assets/80267dcc-2487-4771-855d-129f7b1eb3f7">
+
+
+### visulize the *.gbf in **Geneious** (also there are some other tools can do this, but some of them require converting the file format first.)
+
+**Reference**
+[1] Michael J Tisza, Anna K Belford, Guillermo Domínguez-Huerta, Benjamin Bolduc, Christopher B Buck, Cenote-Taker 2 democratizes virus discovery and sequence annotation, Virus Evolution, Volume 7, Issue 1, January 2021, veaa100, https://doi.org/10.1093/ve/veaa100
