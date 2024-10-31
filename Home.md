@@ -163,5 +163,12 @@ Use FileZilla on Mac, Winscp on Windows to transfer files between your local com
 
 ### visulize the *.gbf in **Geneious** (also there are some other tools can do this, but some of them require converting the file format first.)
 
+<img width="698" alt="image" src="https://github.com/user-attachments/assets/e026d6bb-fc6c-4ef2-88be-6cb09123bf70">
+
+<img width="361" alt="image" src="https://github.com/user-attachments/assets/d34ff027-d5e7-4b36-b4b6-259d6e05ba73">
+
+<img width="1242" alt="image" src="https://github.com/user-attachments/assets/aca2bdcd-1da2-4658-a6d0-cb5ac52ff4c2">
+
+
 **Reference**
 [1] Michael J Tisza, Anna K Belford, Guillermo Domínguez-Huerta, Benjamin Bolduc, Christopher B Buck, Cenote-Taker 2 democratizes virus discovery and sequence annotation, Virus Evolution, Volume 7, Issue 1, January 2021, veaa100, https://doi.org/10.1093/ve/veaa100
