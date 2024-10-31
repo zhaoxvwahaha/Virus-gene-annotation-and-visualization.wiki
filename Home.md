@@ -3,19 +3,12 @@
 ## Overview
 
 Viruses, despite their great abundance and significance in biological systems, remain largely mysterious. Indeed, the vast majority of the 
-
 perhaps hundreds of millions of viral species on the planet remain undiscovered. Additionally, many viruses deposited in central databases 
-
 like GenBank and RefSeq are littered with genes annotated as ‘hypothetical protein’ or the equivalent[1], a efficient virus discovery and 
-
 annotation tool is needed to discover familiar or divergent viral sequences from user-input contigs.
-
 Cenote-Taker 3 which publised at 2013, uses a flexible set of modules to automatically annotate the sequence features of contigs, providing 
-
 more gene information than comparable tools. The outputs include readable and interactive genome maps, virome summary tables, and files that 
-
 can be directly submitted to GenBank, which facilitate virus discovery, annotation, and expansion of the known virome.
-
 Visit [Cenote-Taker3](https://github.com/mtisza1/Cenote-Taker3)to get more information about it. 
 
 ![image](https://github.com/user-attachments/assets/42465112-a857-4432-a93c-861125805923)
