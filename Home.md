@@ -78,8 +78,6 @@ Note: The total database file size is 3.0 GB after decompression, making it pron
 
 ```bash
 conda activate /home/zhaohailong/miniconda3/envs/ct3_env
-
-conda env config vars set CENOTE_DBS=/path/to/ct3_DBs
 ```
 
 ### Running Cenote-Taker 3
@@ -97,11 +95,13 @@ cenotetaker3 -h
 Use your own data or the demo data of covid genomes
 
 ```bash
-cenotetaker3 -c **/home/zhaohailong/Cenote-Taker3/covid-seq/all.fa** -r my_meta_ct3
+cenotetaker3 -c /home/zhaohailong/Cenote-Taker3/covid-seq/all.fa -r my_meta_ct3 -p T
 ```
  -c your input file in fasta format
 
- -r Name of this run. A directory of this name will be created 
+ -r Name of this run. A directory of this name will be created
+
+ -p prune_prophage
 
 If the software executes successfully, you’ll see the information displayed in your terminal：
 
