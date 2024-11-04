@@ -191,7 +191,7 @@ less -S yourfile
 
 <img width="449" alt="image" src="https://github.com/user-attachments/assets/cdf89ae8-d84c-4ab2-ba21-65e81657b716">
 
-(2) Use file transfer tools (FileZilla on Mac, Winscp on Windows) to transfer files between your local computer and Server.
+(2) Use file transfer tools (FileZilla （） on Mac, [winscp](https://winscp.net/eng/docs/guide_install) on Windows) to transfer files between your local computer and Server.
 
 <img width="1194" alt="image" src="https://github.com/user-attachments/assets/80267dcc-2487-4771-855d-129f7b1eb3f7">
 
