@@ -205,6 +205,8 @@ column -t -s $'\t' my_meta_ct3_virus_summary.tsv | less -S
 
 (2) Use file transfer tools (FileZilla for Mac, Winscp for Windows) to transfer files between your local computer and Server.
 
+The information displayed varies across different versions; the paid version shows more details, while the free version has limited information.
+
 <img width="1194" alt="image" src="https://github.com/user-attachments/assets/80267dcc-2487-4771-855d-129f7b1eb3f7">
 
 <img width="1331" alt="image" src="https://github.com/user-attachments/assets/115f1bb8-51da-4cfc-8c2a-6a4ecbe63b51">
