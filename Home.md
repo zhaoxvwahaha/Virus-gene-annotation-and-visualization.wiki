@@ -35,8 +35,6 @@ Annotate virus sequences including:
 
 - Learn how to download and use **[Cenote-Taker3](https://github.com/mtisza1/Cenote-Taker3)** to annotate genome.
 
-- Learn how to transfer file between local and server.
-
 - Learn how to visulize the gene annotation results.
 
 ## Softwares and Databases
