@@ -195,7 +195,7 @@ column -t -s $'\t' my_meta_ct3_virus_summary.tsv | less -S
 
 1. Transfer your *.gbf file on BGI server to your local laptop
 
-（1）Login into [bastion ](https://uomc.genomics.cn/shterm/login?logout) on your web browser
+（1）Login into [bastion ](https://uomc.genomics.cn/shterm/login#/business/resourceaccess) on your web browser
 
 <img width="389" alt="image" src="https://github.com/user-attachments/assets/117e2939-f895-45cf-93b5-80a138817408">
 
