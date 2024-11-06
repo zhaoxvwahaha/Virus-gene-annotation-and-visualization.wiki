@@ -219,6 +219,9 @@ Also there are some other tools such as UCSC Genome Browser, IGV, SnapGene Viewe
 
 <img width="1242" alt="image" src="https://github.com/user-attachments/assets/aca2bdcd-1da2-4658-a6d0-cb5ac52ff4c2">
 
+<img width="1245" alt="image" src="https://github.com/user-attachments/assets/e41e2c33-0ffc-47a8-94b6-2cceeb7e986d">
+
+
 
 **Reference**
 
