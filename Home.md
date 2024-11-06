@@ -41,6 +41,10 @@ Annotate virus sequences including:
 
 Cenote-Taker3 and its build-in databases
 
+Winscp （for windows）/FileZilla （for Mac）
+
+Geneious （Download from：https://www.geneious.com/updates）
+
 ## Steps
 
 ### Install Cenote-Taker3
@@ -49,7 +53,7 @@ Cenote-Taker3 and its build-in databases
 
   Cenote-Taker3 has some scrict prerequisites of dependent softwares or tools, so we create a new environment for it
 
-1. Use mamba to install the bioconda package 
+1. Use conda/mamba to install the bioconda package 
 
 ```bash
 conda create -n ct3_env -c conda-forge -c bioconda cenote-taker3=3.3.2
@@ -72,7 +76,7 @@ get_ct3_dbs -o ct3_DBs --hmm T --hallmark_tax T --refseq_tax  T --mmseqs_cdd T -
 conda env config vars set CENOTE_DBS=/home/zhaohailong/ct3_DBs
 ```
 
-Note: The total database file size is 3.0 GB after decompression, making it prone to interruptions during download and requiring several hours to complete. To save time, you can directly use my environment, which is already fully configured.
+**Note**: The total database file size is 3.0 GB after decompression, making it prone to interruptions during download and requiring several hours to complete. To save time, you can directly use my environment, which is already fully configured.
 
 ```bash
 conda activate /home/zhaohailong/miniconda3/envs/ct3_env
@@ -175,8 +179,18 @@ This Cenote-Taker run finished in 0:03:10.120000
 Review the file content and understand its meaning.
 
 ```bash
-less -S yourfile
+less -S my_meta_ct3_virus_summary.tsv
+
 ```
+<img width="1292" alt="image" src="https://github.com/user-attachments/assets/f5d8d7df-43c2-43be-a44c-c8df1487c576">
+
+For better human readability, we can use the following code
+
+```bash
+column -t -s $'\t' my_meta_ct3_virus_summary.tsv | less -S
+```
+<img width="1292" alt="image" src="https://github.com/user-attachments/assets/8fe995f7-e8c5-41f3-982c-ff0f613b5294">
+
 ### Visulize genome map output file *.gbf
 
 1. Transfer your *.gbf file on BGI server to your local laptop
